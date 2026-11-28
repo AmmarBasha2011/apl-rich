@@ -1,0 +1,20 @@
+{
+  "name": "rich",
+  "package": "rich",
+  "version": "1.0.0",
+  "title": "مكتبة rich — تنسيق الطرفية والألوان للغة APL",
+  "description": "تنسيق الطرفية والألوان. كلمات عربية للغة APL تلف حزمة rich.",
+  "entry": "rich_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rich"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rich"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rich"
+}
