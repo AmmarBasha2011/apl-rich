@@ -24,7 +24,7 @@ pip install rich
 
 ## الكلمات اللي بتضيفها
 
-**590 عنصراً عربياً** (الدوال: 518، الثوابت: 72).
+**577 عنصراً عربياً** (الدوال: 505، الثوابت: 72).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -197,37 +197,24 @@ pip install rich
 | `ريتش_ستاتوس_ستاتوس_بدء` | `rich.status.Status.start` | دالة |
 | `ريتش_ستاتوس_ستاتوس_حدّث` | `rich.status.Status.update` | دالة |
 | `ريتش_ستيل_ستيل` | `rich.style.Style` | دالة |
-| `ريتش_ستيل_ستيل_اعكس` | `rich.style.Style.reverse` | دالة |
 | `ريتش_ستيل_ستيل_امسح_ميتا_اند_لينكس` | `rich.style.Style.clear_meta_and_links` | دالة |
 | `ريتش_ستيل_ستيل_انسخ` | `rich.style.Style.copy` | دالة |
 | `ريتش_ستيل_ستيل_بارس` | `rich.style.Style.parse` | دالة |
-| `ريتش_ستيل_ستيل_بلينك` | `rich.style.Style.blink` | دالة |
-| `ريتش_ستيل_ستيل_بلينك_2` | `rich.style.Style.blink2` | دالة |
-| `ريتش_ستيل_ستيل_بولد` | `rich.style.Style.bold` | دالة |
 | `ريتش_ستيل_ستيل_بيك_أول` | `rich.style.Style.pick_first` | دالة |
 | `ريتش_ستيل_ستيل_تيست` | `rich.style.Style.test` | دالة |
 | `ريتش_ستيل_ستيل_جلب_هتمل_ستيل` | `rich.style.Style.get_html_style` | دالة |
 | `ريتش_ستيل_ستيل_حدّث_لينك` | `rich.style.Style.update_link` | دالة |
-| `ريتش_ستيل_ستيل_ديم` | `rich.style.Style.dim` | دالة |
 | `ريتش_ستيل_ستيل_ريندير` | `rich.style.Style.render` | دالة |
 | `ريتش_ستيل_ستيل_ستاك` | `rich.style.StyleStack` | دالة |
 | `ريتش_ستيل_ستيل_ستاك_اسحب` | `rich.style.StyleStack.pop` | دالة |
 | `ريتش_ستيل_ستيل_ستاك_بوش` | `rich.style.StyleStack.push` | دالة |
-| `ريتش_ستيل_ستيل_ستريك` | `rich.style.Style.strike` | دالة |
 | `ريتش_ستيل_ستيل_سلسلة` | `rich.style.Style.chain` | دالة |
 | `ريتش_ستيل_ستيل_عند` | `rich.style.Style.on` | دالة |
-| `ريتش_ستيل_ستيل_فرام` | `rich.style.Style.frame` | دالة |
 | `ريتش_ستيل_ستيل_فروم_كولور` | `rich.style.Style.from_color` | دالة |
 | `ريتش_ستيل_ستيل_فروم_ميتا` | `rich.style.Style.from_meta` | دالة |
 | `ريتش_ستيل_ستيل_كومبين` | `rich.style.Style.combine` | دالة |
-| `ريتش_ستيل_ستيل_كونسيل` | `rich.style.Style.conceal` | دالة |
 | `ريتش_ستيل_ستيل_نورماليز` | `rich.style.Style.normalize` | دالة |
 | `ريتش_ستيل_ستيل_نول` | `rich.style.Style.null` | دالة |
-| `ريتش_ستيل_ستيل_وفيرلين` | `rich.style.Style.overline` | دالة |
-| `ريتش_ستيل_ستيل_ونديرلين` | `rich.style.Style.underline` | دالة |
-| `ريتش_ستيل_ستيل_ونديرلين_2` | `rich.style.Style.underline2` | دالة |
-| `ريتش_ستيل_ستيل_يتاليك` | `rich.style.Style.italic` | دالة |
-| `ريتش_ستيل_ستيل_ينسيركل` | `rich.style.Style.encircle` | دالة |
 | `ريتش_ستيليد_ستيليد` | `rich.styled.Styled` | دالة |
 | `ريتش_سكرين_سكرين` | `rich.screen.Screen` | دالة |
 | `ريتش_سكوب_ريندير_سكوب` | `rich.scope.render_scope` | دالة |
